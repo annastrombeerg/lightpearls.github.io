@@ -1,0 +1,13 @@
+{
+  "short_name": "Light Pearls",
+  "name": "Light Pearls – Star Stable-klubb",
+  "icons": [{
+    "src": "icon.svg",
+    "type": "image/svg+xml",
+    "sizes": "any"
+  }],
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1e3a",
+  "theme_color": "#0b1e3a"
+}
